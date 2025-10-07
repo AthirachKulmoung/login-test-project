@@ -1,0 +1,10 @@
+[INFO] Checkout code
+[INFO] Setup Node.js v18
+[INFO] Install dependencies
+[INFO] Run Cypress tests
+[PASS] TC01: Login with valid credentials
+[PASS] TC02: Login with invalid password
+[PASS] TC03: Empty username/password
+[PASS] TC05: Remember Me function
+[INFO] Cypress tests completed
+[INFO] Workflow finished successfully

@@ -1,0 +1,9 @@
+| ID   | Issue Description                          | Priority | Status | Notes                           |
+| ---- | ------------------------------------------ | -------- | ------ | ------------------------------- |
+| B001 | Session timeout ยังไม่ทดสอบ                | High     | Open   | ต้อง setup staging environment  |
+| B002 | Account lock หลัง 5 ครั้งยังไม่ทดสอบ       | High     | Open   | ต้องใช้ dummy account           |
+| B003 | SQL Injection - เพิ่ม input testing        | Medium   | Done   | Tested basic cases              |
+| B004 | Remember Me - test browser close           | Medium   | Done   | Passed Cypress automation       |
+| B005 | Forgot Password link navigation            | Low      | Open   | Pending test on staging         |
+| B006 | Empty username/password validation         | Medium   | Done   | Pass manually and automation    |
+| B007 | Error messages consistency across browsers | Low      | Open   | Chrome/Edge/Firefox differences |
